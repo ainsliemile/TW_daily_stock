@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
-    "SOX": "動能: -20.64% (空頭)",
-    "BTC": "120MA: 60017.45 跌破 75115.81 (連22日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3685.30 跌破 4176.17 (連57日) (⚠️ 熊市警訊)",
+    "SOX": "動能: -18.11% (空頭)",
+    "BTC": "120MA: 59193.63 跌破 75079.59 (連23日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3653.20 跌破 4175.90 (連57日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 41119.55 突破 38945.63 (連2日)",
-    "SOX_10MA": "10MA: 9186.71 跌破 9326.31 (連9日) | ⚠️空頭確認"
+    "TWII": "10MA: 39308.08 突破 38937.68 (連1日)",
+    "SOX_10MA": "10MA: 9438.71 突破 9255.55 (連1日) | ⚠️空頭確認"
   },
   "tw_data": [
     {
@@ -100,10 +100,10 @@
       "is_fixed": false
     },
     {
-      "ticker": "2412.TW",
-      "name": "中華電",
-      "price": 165.0,
-      "momentum": 12.448108856088558,
+      "ticker": "00664R.TW",
+      "name": "國泰臺灣加權反1",
+      "price": 1.809999942779541,
+      "momentum": 13.48965549385368,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     }
@@ -112,100 +112,100 @@
     {
       "ticker": "USD",
       "name": "ProShares Ultra Semiconductors",
-      "price": 41.880001068115234,
-      "momentum": -52.50963156664018,
+      "price": 43.68000030517578,
+      "momentum": -51.13043022272402,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
-      "price": 36.56999969482422,
-      "momentum": -72.2517162749423,
+      "price": 39.599998474121094,
+      "momentum": -69.57925670836126,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
-      "ticker": "BWET",
-      "name": "Breakwave Tanker Shipping ETF",
-      "price": 839.7999877929688,
-      "momentum": 173.00841118688845,
+      "ticker": "MRNA",
+      "name": "Moderna",
+      "price": 243.8000030517578,
+      "momentum": 170.8252346429213,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
-      "ticker": "MRNA",
-      "name": "Moderna",
-      "price": 228.63999938964844,
-      "momentum": 152.32047080897988,
+      "ticker": "BWET",
+      "name": "Breakwave Tanker Shipping ETF",
+      "price": 846.8099975585938,
+      "momentum": 167.6728255194032,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "EPAM",
       "name": "EPAM Systems",
-      "price": 163.8300018310547,
-      "momentum": 40.955155005680574,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "price": 992.1400146484375,
-      "momentum": 36.30157262001121,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "CURE",
-      "name": "Direxion Daily Healthcare Bull 3X Shares",
-      "price": 162.94000244140625,
-      "momentum": 32.832979765166925,
+      "price": 164.05999755859375,
+      "momentum": 37.29232203416884,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "CRL",
       "name": "Charles River Laboratories",
-      "price": 337.3900146484375,
-      "momentum": 30.8870744524816,
+      "price": 346.6400146484375,
+      "momentum": 34.27206489913735,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "price": 969.5999755859375,
+      "momentum": 33.927012110569585,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "CURE",
+      "name": "Direxion Daily Healthcare Bull 3X Shares",
+      "price": 160.5399932861328,
+      "momentum": 31.055730719135838,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "VLTO",
       "name": "Veralto",
-      "price": 120.05999755859375,
-      "momentum": 28.395114135004135,
+      "price": 119.08999633789062,
+      "momentum": 26.092761103667065,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
-      "ticker": "IDXX",
-      "name": "Idexx Laboratories",
-      "price": 719.22998046875,
-      "momentum": 28.33090192283059,
+      "ticker": "MCK",
+      "name": "McKesson Corporation",
+      "price": 1076.6400146484375,
+      "momentum": 26.058478852700823,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "CAH",
       "name": "Cardinal Health",
-      "price": 282.8599853515625,
-      "momentum": 26.940282092069985,
+      "price": 280.80999755859375,
+      "momentum": 25.448216329251654,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BDX",
       "name": "Becton Dickinson",
-      "price": 219.36000061035156,
-      "momentum": 26.622368577582918,
+      "price": 216.7899932861328,
+      "momentum": 25.445536468318004,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-11-30 14:00:58",
-  "us_time": "2026-11-30 14:00:58"
+  "tw_time": "2026-12-01 07:00:58",
+  "us_time": "2026-12-01 07:00:58"
 }
