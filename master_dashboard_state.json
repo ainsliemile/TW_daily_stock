@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
-    "SOX": "動能: -9.99% (空頭)",
-    "BTC": "120MA: 59813.58 跌破 75052.04 (連24日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3623.40 跌破 4167.71 (連59日) (⚠️ 熊市警訊)",
+    "SOX": "動能: -10.95% (空頭)",
+    "BTC": "120MA: 59034.36 跌破 75008.60 (連25日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3686.10 跌破 4168.23 (連59日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 41252.01 突破 39196.13 (連4日)",
-    "SOX_10MA": "10MA: 9883.19 突破 9282.80 (連2日) | ⚠️空頭確認"
+    "TWII": "10MA: 41540.04 突破 39090.42 (連3日)",
+    "SOX_10MA": "10MA: 9626.80 突破 9281.19 (連3日) | ⚠️空頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 27.940000534057617,
-      "momentum": -20.220442578123787,
+      "price": 28.34000015258789,
+      "momentum": -19.07828825008913,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 234.0,
-      "momentum": -23.46352876864583,
+      "price": 238.0,
+      "momentum": -22.15521302110132,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
@@ -68,26 +68,26 @@
       "is_fixed": false
     },
     {
-      "ticker": "00674R.TW",
-      "name": "期元大S&P黃金反1",
-      "price": 33.900001525878906,
-      "momentum": 17.333547459534238,
+      "ticker": "00653L.TW",
+      "name": "富邦印度正2",
+      "price": 52.79999923706055,
+      "momentum": 17.683913573029653,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00653L.TW",
-      "name": "富邦印度正2",
-      "price": 51.349998474121094,
-      "momentum": 14.452061926584559,
+      "ticker": "00674R.TW",
+      "name": "期元大S&P黃金反1",
+      "price": 33.650001525878906,
+      "momentum": 16.468255850550364,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00652.TW",
       "name": "富邦印度",
-      "price": 37.0,
-      "momentum": 12.291606492165407,
+      "price": 37.83000183105469,
+      "momentum": 14.810585924613239,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
@@ -112,100 +112,100 @@
     {
       "ticker": "USD",
       "name": "ProShares Ultra Semiconductors",
-      "price": 47.5099983215332,
-      "momentum": -43.956424148432546,
+      "price": 45.34000015258789,
+      "momentum": -45.62454683738149,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
-      "price": 45.66999816894531,
-      "momentum": -60.13907710471255,
+      "price": 42.099998474121094,
+      "momentum": -61.20459723867694,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "price": 238.52999877929688,
-      "momentum": 161.61127108072853,
+      "price": 252.6699981689453,
+      "momentum": 165.6608913761505,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BWET",
       "name": "Breakwave Tanker Shipping ETF",
-      "price": 858.8300170898438,
-      "momentum": 151.8783073149404,
+      "price": 838.2000122070312,
+      "momentum": 140.77469874591125,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "CRL",
       "name": "Charles River Laboratories",
-      "price": 344.79998779296875,
-      "momentum": 38.44085059471944,
+      "price": 362.54998779296875,
+      "momentum": 44.30584530406947,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "EPAM",
       "name": "EPAM Systems",
-      "price": 163.07000732421875,
-      "momentum": 38.063405613993176,
+      "price": 165.5500030517578,
+      "momentum": 42.18610547643642,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "APP",
       "name": "AppLovin",
-      "price": 427.82000732421875,
-      "momentum": 31.70213939959094,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "IDXX",
-      "name": "Idexx Laboratories",
-      "price": 709.8400268554688,
-      "momentum": 29.285283456436055,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals",
-      "price": 977.8300170898438,
-      "momentum": 28.947442361729088,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "BBY",
-      "name": "Best Buy",
-      "price": 103.58999633789062,
-      "momentum": 26.90771323515801,
+      "price": 422.3699951171875,
+      "momentum": 30.31260978689689,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "CURE",
       "name": "Direxion Daily Healthcare Bull 3X Shares",
-      "price": 153.83999633789062,
-      "momentum": 26.213370735776703,
+      "price": 160.91000366210938,
+      "momentum": 29.938543538838765,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
-      "ticker": "ALLE",
-      "name": "Allegion",
-      "price": 189.9499969482422,
-      "momentum": 24.950421545584238,
+      "ticker": "BIB",
+      "name": "ProShares Ultra Nasdaq Biotechnology",
+      "price": 65.70870208740234,
+      "momentum": 28.640663668798776,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "price": 998.6099853515625,
+      "momentum": 27.668941654731423,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "price": 404.5799865722656,
+      "momentum": 27.489200223166936,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "RVTY",
+      "name": "Revvity",
+      "price": 156.6699981689453,
+      "momentum": 26.075130487946186,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-02 14:00:58",
-  "us_time": "2026-12-02 14:00:58"
+  "tw_time": "2026-12-03 07:00:53",
+  "us_time": "2026-12-03 07:00:53"
 }
