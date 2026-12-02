@@ -3,107 +3,107 @@
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
     "SOX": "動能: -9.99% (空頭)",
-    "BTC": "120MA: 59882.64 跌破 75052.62 (連24日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3632.00 跌破 4171.83 (連58日) (⚠️ 熊市警訊)",
+    "BTC": "120MA: 59813.58 跌破 75052.04 (連24日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3623.40 跌破 4167.71 (連59日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 41119.55 突破 38945.63 (連2日)",
+    "TWII": "10MA: 41252.01 突破 39196.13 (連4日)",
     "SOX_10MA": "10MA: 9883.19 突破 9282.80 (連2日) | ⚠️空頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 27.729999542236328,
-      "momentum": -20.844139651404713,
+      "price": 27.940000534057617,
+      "momentum": -20.220442578123787,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 231.75,
-      "momentum": -23.96628706066278,
+      "price": 234.0,
+      "momentum": -23.46352876864583,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
     {
       "ticker": "2466.TW",
       "name": "冠西電",
-      "price": 437.0,
-      "momentum": 166.5909090909091,
+      "price": 411.0,
+      "momentum": 167.66347687400315,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "3701.TW",
       "name": "大眾控",
-      "price": 62.20000076293945,
-      "momentum": 33.35386238423686,
+      "price": 60.79999923706055,
+      "momentum": 33.70262302637311,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "2413.TW",
       "name": "環科",
-      "price": 59.599998474121094,
-      "momentum": 26.390322647203234,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "1476.TW",
-      "name": "儒鴻",
-      "price": 387.0,
-      "momentum": 22.872312278411798,
+      "price": 58.599998474121094,
+      "momentum": 27.61998792052197,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "1477.TW",
       "name": "聚陽",
-      "price": 243.5,
-      "momentum": 21.666458736198614,
+      "price": 249.0,
+      "momentum": 25.039694541055503,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00653L.TW",
-      "name": "富邦印度正2",
-      "price": 52.54999923706055,
-      "momentum": 19.197693943149464,
+      "ticker": "1476.TW",
+      "name": "儒鴻",
+      "price": 385.0,
+      "momentum": 23.70124339976154,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00674R.TW",
       "name": "期元大S&P黃金反1",
-      "price": 33.369998931884766,
-      "momentum": 17.216323800467137,
+      "price": 33.900001525878906,
+      "momentum": 17.333547459534238,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "00653L.TW",
+      "name": "富邦印度正2",
+      "price": 51.349998474121094,
+      "momentum": 14.452061926584559,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00652.TW",
       "name": "富邦印度",
-      "price": 37.43000030517578,
-      "momentum": 14.839820475609077,
+      "price": 37.0,
+      "momentum": 12.291606492165407,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "3661.TW",
       "name": "世芯-KY",
-      "price": 4230.0,
-      "momentum": 14.733682506573153,
+      "price": 3930.0,
+      "momentum": 11.177374883286827,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "4916.TW",
       "name": "事欣科",
-      "price": 116.5,
-      "momentum": 13.658536585365844,
+      "price": 109.0,
+      "momentum": 10.972774074156211,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     }
@@ -177,7 +177,7 @@
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "price": 977.8300170898438,
-      "momentum": 28.9474368650394,
+      "momentum": 28.947442361729088,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
@@ -206,6 +206,6 @@
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-02 07:01:04",
-  "us_time": "2026-12-02 07:01:04"
+  "tw_time": "2026-12-02 14:00:58",
+  "us_time": "2026-12-02 14:00:58"
 }
