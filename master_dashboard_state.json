@@ -3,107 +3,107 @@
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
     "SOX": "動能: -14.52% (空頭)",
-    "BTC": "120MA: 45856.59 跌破 74410.12 (連29日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3783.30 跌破 4159.54 (連61日) (⚠️ 熊市警訊)",
+    "BTC": "120MA: 47779.58 跌破 74426.15 (連29日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3784.50 跌破 4154.79 (連62日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 40963.46 突破 40050.77 (連6日)",
+    "TWII": "10MA: 38886.28 跌破 40258.21 (連1日)",
     "SOX_10MA": "10MA: 9362.48 突破 9310.42 (連5日) | ✅多頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 27.3799991607666,
-      "momentum": -15.030625595766207,
+      "price": 24.700000762939453,
+      "momentum": -18.16466770828928,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 229.5500030517578,
-      "momentum": -17.74895827776074,
+      "price": 207.60000610351562,
+      "momentum": -20.495289365792452,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "2466.TW",
       "name": "冠西電",
-      "price": 396.5,
-      "momentum": 157.26365546218486,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "2413.TW",
-      "name": "環科",
-      "price": 57.20000076293945,
-      "momentum": 30.357175710477236,
+      "price": 404.5,
+      "momentum": 181.2113131373023,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "3701.TW",
       "name": "大眾控",
-      "price": 61.0,
-      "momentum": 29.112694631351964,
+      "price": 58.29999923706055,
+      "momentum": 33.703861359852496,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "1477.TW",
-      "name": "聚陽",
-      "price": 255.0,
-      "momentum": 24.4915798487227,
+      "ticker": "2413.TW",
+      "name": "環科",
+      "price": 55.0,
+      "momentum": 31.58063818072414,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00875.TW",
       "name": "國泰網路資安",
-      "price": 68.8499984741211,
-      "momentum": 22.505027466085192,
+      "price": 70.5999984741211,
+      "momentum": 29.069251030635947,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "1477.TW",
+      "name": "聚陽",
+      "price": 249.5,
+      "momentum": 22.8721988287111,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "3661.TW",
       "name": "世芯-KY",
-      "price": 4220.0,
-      "momentum": 21.914541692701427,
+      "price": 4085.0,
+      "momentum": 22.605243641757188,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "7799.TW",
       "name": "禾榮科",
-      "price": 445.5,
-      "momentum": 17.216614906832294,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "4916.TW",
-      "name": "事欣科",
-      "price": 109.5,
-      "momentum": 15.856537807043091,
+      "price": 455.5,
+      "momentum": 20.79776365875503,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "6526.TW",
       "name": "達發",
-      "price": 755.0,
-      "momentum": 15.546971236938123,
+      "price": 726.0,
+      "momentum": 15.792124542124542,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00674R.TW",
-      "name": "期元大S&P黃金反1",
-      "price": 33.40999984741211,
-      "momentum": 15.111325335180936,
+      "ticker": "4916.TW",
+      "name": "事欣科",
+      "price": 103.0,
+      "momentum": 15.30569186652373,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "2313.TW",
+      "name": "華通",
+      "price": 217.0,
+      "momentum": 14.21356998187826,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     }
@@ -122,7 +122,7 @@
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
       "price": 38.20000076293945,
       "momentum": -63.059277964693386,
-      "status": "⭐️ 買進標的",
+      "status": "❌ 跌破TWII濾網",
       "is_fixed": true
     },
     {
@@ -206,6 +206,6 @@
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-07 07:00:56",
-  "us_time": "2026-12-07 07:00:56"
+  "tw_time": "2026-12-07 14:00:57",
+  "us_time": "2026-12-07 14:00:57"
 }
