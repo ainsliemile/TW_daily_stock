@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
-    "SOX": "動能: -12.29% (空頭)",
-    "BTC": "120MA: 47480.36 跌破 74270.02 (連30日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3809.10 跌破 4150.02 (連63日) (⚠️ 熊市警訊)",
+    "SOX": "動能: -14.99% (空頭)",
+    "BTC": "120MA: 47525.31 跌破 74132.84 (連31日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3783.60 跌破 4149.81 (連63日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 38976.81 跌破 40143.66 (連2日)",
-    "SOX_10MA": "10MA: 8991.85 跌破 9368.74 (連1日) | ✅多頭確認"
+    "TWII": "10MA: 38886.28 跌破 40258.21 (連1日)",
+    "SOX_10MA": "10MA: 8933.82 跌破 9303.32 (連2日) | ✅多頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 24.68000030517578,
-      "momentum": -23.62199669189742,
+      "price": 24.700000762939453,
+      "momentum": -18.16466770828928,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 208.10000610351562,
-      "momentum": -25.735703710418097,
+      "price": 207.60000610351562,
+      "momentum": -20.495289365792452,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
@@ -52,18 +52,18 @@
       "is_fixed": false
     },
     {
-      "ticker": "2413.TW",
-      "name": "環科",
-      "price": 58.0,
-      "momentum": 27.336439469675966,
+      "ticker": "00875.TW",
+      "name": "國泰網路資安",
+      "price": 70.5999984741211,
+      "momentum": 29.069251030635947,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00875.TW",
-      "name": "國泰網路資安",
-      "price": 68.5999984741211,
-      "momentum": 25.41289823119652,
+      "ticker": "2413.TW",
+      "name": "環科",
+      "price": 58.0,
+      "momentum": 27.336439469675966,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
@@ -100,10 +100,10 @@
       "is_fixed": false
     },
     {
-      "ticker": "00653L.TW",
-      "name": "富邦印度正2",
-      "price": 53.849998474121094,
-      "momentum": 13.88250058698074,
+      "ticker": "6526.TW",
+      "name": "達發",
+      "price": 730.0,
+      "momentum": 12.285119765434727,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     }
@@ -112,100 +112,100 @@
     {
       "ticker": "USD",
       "name": "ProShares Ultra Semiconductors",
-      "price": 36.810001373291016,
-      "momentum": -48.97594691598748,
+      "price": 36.29999923706055,
+      "momentum": -51.06233767853033,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
-      "price": 33.36000061035156,
-      "momentum": -58.5023902374264,
+      "price": 32.650001525878906,
+      "momentum": -62.27310673569747,
       "status": "❌ 跌破TWII濾網",
       "is_fixed": true
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "price": 258.3900146484375,
-      "momentum": 177.99265714239664,
+      "price": 256.67999267578125,
+      "momentum": 176.0108743451031,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BWET",
       "name": "Breakwave Tanker Shipping ETF",
-      "price": 830.0,
-      "momentum": 132.35735094056466,
+      "price": 820.5499877929688,
+      "momentum": 131.2281143238356,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "price": 455.1400146484375,
-      "momentum": 50.19935924404052,
+      "price": 471.1099853515625,
+      "momentum": 57.177961013287955,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BUG",
       "name": "Global X Cybersecurity ETF",
-      "price": 55.4900016784668,
-      "momentum": 40.75959833762792,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "price": 344.0,
-      "momentum": 38.9771554523759,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
-      "price": 165.0399932861328,
-      "momentum": 37.78859598610486,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "BIIB",
-      "name": "Biogen",
-      "price": 294.989990234375,
-      "momentum": 37.63238092661869,
+      "price": 58.45000076293945,
+      "momentum": 49.85507055058,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "price": 1035.22998046875,
-      "momentum": 37.456253090155386,
+      "price": 1060.47998046875,
+      "momentum": 40.43472034437485,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
-      "ticker": "BIB",
-      "name": "ProShares Ultra Nasdaq Biotechnology",
-      "price": 65.62999725341797,
-      "momentum": 32.5392096812616,
+      "ticker": "CHTR",
+      "name": "Charter Communications",
+      "price": 178.38999938964844,
+      "momentum": 38.701382523413216,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
-      "ticker": "CURE",
-      "name": "Direxion Daily Healthcare Bull 3X Shares",
-      "price": 164.86000061035156,
-      "momentum": 31.861898163344883,
+      "ticker": "EPAM",
+      "name": "EPAM Systems",
+      "price": 163.25,
+      "momentum": 38.50004363916078,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "BIIB",
+      "name": "Biogen",
+      "price": 300.05999755859375,
+      "momentum": 37.97344570453425,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "HACK",
+      "name": "Amplify Cybersecurity ETF",
+      "price": 144.88999938964844,
+      "momentum": 37.88999689327046,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "FTNT",
+      "name": "Fortinet",
+      "price": 184.55499267578125,
+      "momentum": 35.347371795635055,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-08 14:00:57",
-  "us_time": "2026-12-08 14:00:57"
+  "tw_time": "2026-12-09 07:01:01",
+  "us_time": "2026-12-09 07:01:01"
 }
