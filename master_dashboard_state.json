@@ -3,107 +3,107 @@
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
     "SOX": "動能: -17.96% (空頭)",
-    "BTC": "120MA: 45171.13 跌破 73342.70 (連37日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3686.50 跌破 4136.35 (連67日) (⚠️ 熊市警訊)",
+    "BTC": "120MA: 44275.20 跌破 73335.23 (連37日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3718.90 跌破 4133.64 (連68日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 36814.39 跌破 39910.90 (連5日)",
+    "TWII": "10MA: 36102.06 跌破 38957.97 (連7日)",
     "SOX_10MA": "10MA: 8886.08 跌破 9287.74 (連6日) | ⚠️空頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 22.229999542236328,
-      "momentum": -35.25932777504855,
+      "price": 21.149999618530273,
+      "momentum": -32.773252961965824,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 186.35000610351562,
-      "momentum": -37.3262643082081,
+      "price": 177.60000610351562,
+      "momentum": -34.67727485378026,
       "status": "❌ 跌破SOX 10MA(連4日)",
       "is_fixed": true
     },
     {
       "ticker": "2466.TW",
       "name": "冠西電",
-      "price": 383.0,
-      "momentum": 137.397686107873,
+      "price": 404.0,
+      "momentum": 140.75237313957575,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "1477.TW",
       "name": "聚陽",
-      "price": 267.5,
-      "momentum": 27.03415756827303,
+      "price": 266.5,
+      "momentum": 27.165825101866183,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00875.TW",
       "name": "國泰網路資安",
-      "price": 67.05000305175781,
-      "momentum": 20.801045167053324,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "1476.TW",
-      "name": "儒鴻",
-      "price": 393.5,
-      "momentum": 18.75039032876835,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "00632R.TW",
-      "name": "元大台灣50反1",
-      "price": 11.84000015258789,
-      "momentum": 18.262737018857056,
-      "status": "⭐️ 買進標的",
-      "is_fixed": false
-    },
-    {
-      "ticker": "00686R.TW",
-      "name": "群益臺灣加權反1",
-      "price": 1.1799999475479126,
-      "momentum": 18.106290213240396,
+      "price": 67.19999694824219,
+      "momentum": 20.504756182088336,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00664R.TW",
       "name": "國泰臺灣加權反1",
-      "price": 1.9299999475479126,
-      "momentum": 17.840648795728843,
+      "price": 1.940000057220459,
+      "momentum": 19.826143044777112,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "00686R.TW",
+      "name": "群益臺灣加權反1",
+      "price": 1.2000000476837158,
+      "momentum": 17.41122629213376,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "00632R.TW",
+      "name": "元大台灣50反1",
+      "price": 12.09000015258789,
+      "momentum": 16.003544057650988,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
       "ticker": "00676R.TW",
       "name": "富邦臺灣加權反1",
-      "price": 6.510000228881836,
-      "momentum": 17.494881085216484,
+      "price": 6.659999847412109,
+      "momentum": 15.828008960799778,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00653L.TW",
-      "name": "富邦印度正2",
-      "price": 52.599998474121094,
-      "momentum": 12.444980094625368,
+      "ticker": "00673R.TW",
+      "name": "期元大S&P原油反1",
+      "price": 11.90999984741211,
+      "momentum": 14.436015831102921,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00674R.TW",
-      "name": "期元大S&P黃金反1",
-      "price": 32.970001220703125,
-      "momentum": 12.295227464348857,
+      "ticker": "1476.TW",
+      "name": "儒鴻",
+      "price": 377.0,
+      "momentum": 14.298993900380385,
+      "status": "⭐️ 買進標的",
+      "is_fixed": false
+    },
+    {
+      "ticker": "2412.TW",
+      "name": "中華電",
+      "price": 172.5,
+      "momentum": 14.140193933853528,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     }
@@ -206,6 +206,6 @@
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-15 07:00:58",
-  "us_time": "2026-12-15 07:00:58"
+  "tw_time": "2026-12-15 14:00:54",
+  "us_time": "2026-12-15 14:00:54"
 }
