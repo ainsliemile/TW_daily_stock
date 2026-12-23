@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
-    "SOX": "動能: -6.36% (空頭)",
-    "BTC": "120MA: 47064.92 跌破 71518.55 (連45日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3606.50 跌破 4111.73 (連74日) (⚠️ 熊市警訊)",
+    "SOX": "動能: -2.32% (空頭)",
+    "BTC": "120MA: 46921.18 跌破 71262.50 (連46日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3641.40 跌破 4112.02 (連74日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 37271.13 跌破 37782.10 (連1日)",
-    "SOX_10MA": "10MA: 10125.62 突破 9372.10 (連4日) | ✅多頭確認"
+    "TWII": "10MA: 39520.69 突破 37952.67 (連3日)",
+    "SOX_10MA": "10MA: 9831.26 突破 9461.85 (連5日) | ✅多頭確認"
   },
   "tw_data": [
     {
       "ticker": "00631L.TW",
       "name": "元大台灣50正2",
-      "price": 22.299999237060547,
-      "momentum": -16.881255152851253,
+      "price": 24.15999984741211,
+      "momentum": -9.948478406813527,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "00675L.TW",
       "name": "富邦臺灣加權正2",
-      "price": 186.9499969482422,
-      "momentum": -18.327729344347677,
+      "price": 202.75,
+      "momentum": -11.4252305657007,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
@@ -60,18 +60,18 @@
       "is_fixed": false
     },
     {
-      "ticker": "6526.TW",
-      "name": "達發",
-      "price": 904.0,
-      "momentum": 30.197056168048565,
+      "ticker": "00875.TW",
+      "name": "國泰網路資安",
+      "price": 75.5,
+      "momentum": 31.19511920543757,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
     {
-      "ticker": "00875.TW",
-      "name": "國泰網路資安",
-      "price": 74.9000015258789,
-      "momentum": 29.58225585947862,
+      "ticker": "6526.TW",
+      "name": "達發",
+      "price": 904.0,
+      "momentum": 30.197056168048565,
       "status": "⭐️ 買進標的",
       "is_fixed": false
     },
@@ -112,100 +112,100 @@
     {
       "ticker": "USD",
       "name": "ProShares Ultra Semiconductors",
-      "price": 46.59000015258789,
-      "momentum": -34.60023728966635,
+      "price": 44.720001220703125,
+      "momentum": -26.146465085438674,
       "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "SOXL",
       "name": "Direxion Daily Semiconductor Bull 3X Shares",
-      "price": 44.2400016784668,
-      "momentum": -51.36527177472716,
-      "status": "❌ 跌破TWII濾網",
+      "price": 40.04999923706055,
+      "momentum": -41.82089714279358,
+      "status": "⭐️ 買進標的",
       "is_fixed": true
     },
     {
       "ticker": "MRNA",
       "name": "Moderna",
-      "price": 245.66000366210938,
-      "momentum": 120.17605484944723,
+      "price": 252.1199951171875,
+      "momentum": 128.3383836618005,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BWET",
       "name": "Breakwave Tanker Shipping ETF",
-      "price": 658.739990234375,
-      "momentum": 68.54799396859424,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "EPAM",
-      "name": "EPAM Systems",
-      "price": 156.07000732421875,
-      "momentum": 48.88118459068842,
+      "price": 725.3200073242188,
+      "momentum": 109.41708539619313,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "price": 493.260009765625,
-      "momentum": 45.86671217683798,
+      "price": 496.6000061035156,
+      "momentum": 48.33271003095212,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "EPAM",
+      "name": "EPAM Systems",
+      "price": 155.8300018310547,
+      "momentum": 47.35489453585559,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "BUG",
       "name": "Global X Cybersecurity ETF",
-      "price": 60.459999084472656,
-      "momentum": 45.323974207941944,
+      "price": 60.63999938964844,
+      "momentum": 46.88947251935269,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "PLTR",
       "name": "Palantir Technologies",
-      "price": 207.0399932861328,
-      "momentum": 41.3510747921209,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "price": 350.07000732421875,
-      "momentum": 39.04671410219668,
-      "status": "❌ SOX動能轉弱",
-      "is_fixed": false
-    },
-    {
-      "ticker": "PTC",
-      "name": "PTC Inc.",
-      "price": 196.57000732421875,
-      "momentum": 38.626991712488696,
+      "price": 207.8300018310547,
+      "momentum": 45.437603306876184,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "CHTR",
       "name": "Charter Communications",
-      "price": 174.9199981689453,
-      "momentum": 37.76014141147668,
+      "price": 179.17999267578125,
+      "momentum": 43.06317778587987,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "PTC",
+      "name": "PTC Inc.",
+      "price": 196.42999267578125,
+      "momentum": 38.17623490396158,
+      "status": "❌ SOX動能轉弱",
+      "is_fixed": false
+    },
+    {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "price": 352.7300109863281,
+      "momentum": 37.98009272738397,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     },
     {
       "ticker": "REGN",
       "name": "Regeneron Pharmaceuticals",
-      "price": 1029.8599853515625,
-      "momentum": 35.62969210717277,
+      "price": 1043.3399658203125,
+      "momentum": 37.098853928678736,
       "status": "❌ SOX動能轉弱",
       "is_fixed": false
     }
   ],
-  "tw_time": "2026-12-23 14:00:58",
-  "us_time": "2026-12-23 14:00:58"
+  "tw_time": "2026-12-24 07:00:59",
+  "us_time": "2026-12-24 07:00:59"
 }
