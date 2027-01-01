@@ -3,11 +3,11 @@
   "filters": {
     "IXIC": "20MA: 25672.37 跌破 26335.57 (連2日)",
     "SOX": "動能: -16.35% (空頭)",
-    "BTC": "120MA: 49466.73 跌破 69327.32 (連54日) (⚠️ 熊市警訊)",
-    "GOLD": "120MA: 3588.90 跌破 4090.46 (連79日) (⚠️ 熊市警訊)",
+    "BTC": "120MA: 49120.50 跌破 69324.43 (連54日) (⚠️ 熊市警訊)",
+    "GOLD": "120MA: 3596.70 跌破 4090.53 (連79日) (⚠️ 熊市警訊)",
     "STLFSI4": "<a href=\"https://fred.stlouisfed.org/series/STLFSI4\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: >0 | 🚨熊市: >0.5)",
     "CDS": "<a href=\"https://hk.investing.com/rates-bonds/united-states-cds-5-years-usd\" target=\"_blank\" style=\"color:#79c0ff; text-decoration:underline;\">🔗 點擊查詢</a> (⚠️警戒: 月漲>20% | 🚨熊市: >40%)",
-    "TWII": "10MA: 39075.91 突破 38279.11 (連4日)",
+    "TWII": "10MA: 38835.27 突破 38475.99 (連5日)",
     "SOX_10MA": "10MA: 9339.92 跌破 9802.84 (連3日) | ✅多頭確認"
   },
   "tw_data": [
@@ -206,6 +206,6 @@
       "is_fixed": false
     }
   ],
-  "tw_time": "2027-01-01 07:01:02",
-  "us_time": "2027-01-01 07:01:02"
+  "tw_time": "2027-01-01 14:01:05",
+  "us_time": "2027-01-01 14:01:05"
 }
